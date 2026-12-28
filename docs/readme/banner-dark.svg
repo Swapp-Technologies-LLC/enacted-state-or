@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t">
+<title id="t">Enacted — Oregon</title>
+<rect width="1280" height="320" fill="#0b2732"/>
+<g transform="translate(45.5 95.8) scale(2.5)">
+  <rect x="9" y="9" width="28" height="37" stroke="#88a1a6" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <rect x="21" y="15" width="28" height="37" fill="#f7f4ee" stroke="#527a83" stroke-width="3"/>
+  <rect x="21" y="15" width="4" height="37" fill="#9cd0ca"/>
+</g>
+<text x="217" y="164" fill="#f7f4ee" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="600" letter-spacing="-1">Enacted</text>
+<text x="219" y="220" fill="#9cd0ca" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="400">Oregon</text>
+<text x="219" y="264" fill="#c9d6d8" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400">What changed. What&#x2019;s current. Who to ask.</text>
+</svg>

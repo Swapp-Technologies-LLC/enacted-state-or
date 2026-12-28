@@ -1,0 +1,11 @@
+# Cache & artifacts
+.cache/*
+!.cache/0c4ef4a96e41f482cb9b0eb23c7d0268ec83c2a4747dc06f0213b966b0e3ba0a.html
+__pycache__/
+*.py[cod]
+
+# Local previews and test cache
+dev/
+.pytest_cache/
+
+sources-health.json

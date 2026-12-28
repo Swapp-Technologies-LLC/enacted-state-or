@@ -1,0 +1,67 @@
+{
+  "source_url": "https://www.clackamas.us/planning/zdo-proposed",
+  "fetched_at": "2026-12-28T04:58:25Z",
+  "removed_since_previous": [],
+  "proposed": [
+    {
+      "ordinance_number": "ZDO-294",
+      "title": "Ordinance ZDO-294: Minor and Time Sensitive Comprehensive Plan and ZDO Amendments FY2027",
+      "url": "https://www.clackamas.us/planning/zdo294",
+      "raw_sha256": "60bc7eb09cd1f6a00b1ffed114ac0a135a672342f1e1807f89d6404b1b88c174",
+      "fetched_at": "2026-12-28T04:58:31Z",
+      "status_as_of": "2026-12-28",
+      "hearings": [
+        {
+          "body": "Planning Commission",
+          "date": "2026-10-26",
+          "time_as_printed": "6:30 p.m., Monday, October 26, 2026"
+        },
+        {
+          "body": "Board of County Commissioners",
+          "date": "2026-11-10",
+          "time_as_printed": "11:00 a.m., Tuesday, November 10, 2026"
+        }
+      ]
+    },
+    {
+      "ordinance_number": "ZDO-296",
+      "title": "Z0411-26 & ZDO-296, City of Canby Urban Growth Boundary (UGB) Expansion",
+      "url": "https://www.clackamas.us/planning/z0411-26-zdo-296",
+      "raw_sha256": "00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f",
+      "fetched_at": "2026-12-28T04:58:36Z",
+      "status_as_of": "2026-12-28",
+      "hearings": [
+        {
+          "body": "Planning Commission",
+          "date": "2026-11-09",
+          "time_as_printed": "6:30 p.m., Monday, November 9, 2026"
+        },
+        {
+          "body": "Board of County Commissioners",
+          "date": "2026-12-01",
+          "time_as_printed": "1:30 p.m., Tuesday, December 1, 2026"
+        }
+      ]
+    },
+    {
+      "ordinance_number": "ZDO-297",
+      "title": "Z0405-26 & ZDO-297, City of Molalla Urban Growth Boundary (UGB) Expansion",
+      "url": "https://www.clackamas.us/planning/z0405-26-zdo-297",
+      "raw_sha256": "0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62",
+      "fetched_at": "2026-12-28T04:58:41Z",
+      "status_as_of": "2026-12-28",
+      "hearings": [
+        {
+          "body": "Planning Commission",
+          "date": "2026-11-09",
+          "time_as_printed": "Monday, November 9, 2026, hearing will begin no earlier than 7:30 p.m., but may begin later, depending on preceding items"
+        },
+        {
+          "body": "Board of County Commissioners",
+          "date": "2026-12-01",
+          "time_as_printed": "Tuesday, December 1, 2026, hearing will begin no earlier than 2:30 p.m., but may begin later, depending on preceding items"
+        }
+      ]
+    }
+  ]
+}

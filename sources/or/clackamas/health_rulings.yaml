@@ -1,0 +1,8 @@
+# Founder rulings on health watch terms matched in Clackamas County records.
+# Each entry in `rulings` carries:
+#   ordinance: e.g. ZDO-294
+#   terms: list of matched watch terms covered by this ruling
+#   decision: not_health_related or health_related
+#   decided_by: founder
+#   decided_at: ISO date (YYYY-MM-DD)
+rulings: []

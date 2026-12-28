@@ -1,0 +1,110 @@
+# Schema contract for Clackamas County, Oregon Zoning and Development Ordinance (ZDO)
+# Source: https://www.clackamas.us/planning/zdo (primary government portal only)
+source_id: clackamas_zdo
+source_key: or/clackamas
+jurisdiction: or/clackamas
+jurisdiction_name: Clackamas County
+legislative_body: Clackamas County Board of County Commissioners
+
+hosts_allowed:
+  - www.clackamas.us
+
+hosts_forbidden:
+  - docs.clackamas.us
+  - dochub.clackamas.us
+  - cmap.clackamas.us
+  - municode.com
+  - amlegal.com
+  - ecode360.com
+  - encodeplus.com
+
+urls:
+  zdo_index: https://www.clackamas.us/planning/zdo
+  proposed_index: https://www.clackamas.us/planning/zdoproposed.html
+  authority_page: https://www.clackamas.us/planning
+
+expected_counts:
+  sections: 93
+  proposed_amendments: 3
+
+adopted_record_min_date: "2026-01-01"
+
+source_credit: "Source: Clackamas County, Oregon, Zoning and Development Ordinance"
+
+# Selectors and extraction rules (missing required selector -> fail with 'schema changed: <selector>')
+selectors:
+  main_content:
+    - ".region-content"
+    - main
+    - "#main-content"
+    - "#content"
+    - "article"
+    - "[role='main']"
+  remove_elements:
+    - script
+    - style
+    - noscript
+    - svg
+    - img
+    - picture
+    - iframe
+    - header
+    - footer
+    - nav
+    - aside
+    - form
+    - ".right_col"
+    - ".generic_right"
+    - ".menu"
+    - ".nav"
+    - ".navbar"
+    - ".sidebar"
+    - ".region-sidebar-first"
+    - ".region-sidebar-second"
+    - ".breadcrumb"
+    - ".breadcrumbs"
+    - ".events"
+    - ".event-list"
+    - ".site-footer"
+    - ".site-header"
+    - "#header"
+    - "#footer"
+    - "#sidebar"
+    - "[role='navigation']"
+    - "[role='banner']"
+    - "[role='contentinfo']"
+    - "[role='complementary']"
+  zdo_section_link_pattern: "^/planning/zdo([0-9]+[a-zA-Z0-9-]*)(?:\\.html?)?$"
+  proposed_link_pattern: "^/planning/zdo[-_]?([0-9]{3,4}[a-zA-Z0-9-]*)(?:\\.html?)?$"
+  section_title_selectors:
+    - h1
+    - "h2"
+  proposed_title_selectors:
+    - h1
+    - "h2"
+
+required_selectors:
+  zdo_index:
+    - "main_content"
+    - "zdo_section_links"
+  section_page:
+    - "main_content"
+    - "section_title"
+  proposed_index:
+    - "main_content"
+  proposed_page:
+    - "main_content"
+    - "proposed_title"
+  authority_page:
+    - "main_content"
+
+# Patterns for bracketed legislative history lines
+history_patterns:
+  bracket_block: "\\[([^\\[\\]]*(?:Ord\\.|Ordinance)[^\\[\\]]*)\\]"
+  entry_item: "(?P<action>Amended|Adopted|Repealed|Added|Enacted|Revised|Renumbered|Recodified|Superseded|Effective)?\\s*(?:by\\s+)?(?:Ord\\.?|Ordinance)\\s+(?P<number>ZDO-\\d+[A-Za-z0-9-]*)(?:\\s*,\\s*(?P<date>\\d{1,2}/\\d{1,2}/\\d{4}|[A-Za-z]+\\s+\\d{1,2},\\s*\\d{4}))?"
+
+# Expected authority contact values (if live page differs, importer uses live text and reports it)
+expected_authority:
+  office: "Planning and Zoning"
+  phone: "503-742-4500"
+  email: "zoninginfo@clackamas.us"

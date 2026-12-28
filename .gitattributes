@@ -1,0 +1,11 @@
+# Saved source files, authority pages, timeline copies, and text captures are
+# hash-checked byte for byte. Never convert line endings on commit or checkout.
+.cache/*.html -text
+sources/*/*/timeline/robots/* -text
+sources/*/*/timeline/policy/* -text
+sources/*/*/timeline/timeline.jsonl -text
+sources/*/*/timeline/timeline.head.json -text
+sources/*/*/zdo/sections/*.txt -text
+sources/*/*/zdo/source_captures/*.txt -text
+sources/health_watch_terms.yaml -text
+sources/health_watch_terms.sha256 -text

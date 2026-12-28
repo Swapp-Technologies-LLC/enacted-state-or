@@ -1,0 +1,909 @@
+{
+  "repository": "enacted-state-or",
+  "check_timestamp": "2026-12-28T11:44:02.049229+00:00",
+  "date_renderings_rules": [
+    "YYYY-MM-DD",
+    "MM/DD/YYYY",
+    "M/D/YYYY",
+    "M/DD/YYYY",
+    "MM/D/YYYY",
+    "Month D, YYYY",
+    "Month DD, YYYY",
+    "Mon D, YYYY",
+    "Mon. D, YYYY",
+    "Mon DD, YYYY",
+    "Mon. DD, YYYY",
+    "D Month YYYY",
+    "DD Month YYYY",
+    "D Mon YYYY",
+    "D Mon. YYYY",
+    "Month YYYY",
+    "Mon YYYY",
+    "Mon. YYYY"
+  ],
+  "records": [
+    {
+      "record": "clackamas/ordinances/zdo_293.md",
+      "record_type": "legislative",
+      "jurisdiction": "or/clackamas",
+      "source_host": "www.clackamas.us",
+      "sources_available": [
+        "sources/or/clackamas/zdo/source_captures/5e88c1aa96b51fda7658b5bcf9ecd8cef53e3c51b3f62f95368baa980aa51b9a.txt",
+        "sources/or/clackamas/zdo/sections/315.txt",
+        "sources/or/clackamas/zdo/sections/316.txt",
+        "sources/or/clackamas/zdo/sections/401.txt",
+        "sources/or/clackamas/zdo/sections/406.txt",
+        "sources/or/clackamas/zdo/sections/407.txt",
+        "sources/or/clackamas/zdo/sections/510.txt",
+        "sources/or/clackamas/zdo/sections/511.txt",
+        "sources/or/clackamas/zdo/sections/512.txt",
+        "sources/or/clackamas/zdo/sections/602.txt",
+        "sources/or/clackamas/zdo/sections/703.txt",
+        "sources/or/clackamas/zdo/sections/704.txt",
+        "sources/or/clackamas/zdo/sections/705.txt",
+        "sources/or/clackamas/zdo/sections/706.txt",
+        "sources/or/clackamas/zdo/sections/709.txt",
+        "sources/or/clackamas/zdo/sections/710.txt",
+        "sources/or/clackamas/zdo/sections/712.txt",
+        "sources/or/clackamas/zdo/sections/713.txt",
+        "sources/or/clackamas/zdo/sections/806.txt",
+        "sources/or/clackamas/zdo/sections/837.txt",
+        "sources/or/clackamas/zdo/sections/839.txt",
+        "sources/or/clackamas/zdo/sections/840.txt",
+        "sources/or/clackamas/zdo/sections/841.txt",
+        "sources/or/clackamas/zdo/sections/848.txt",
+        "sources/or/clackamas/zdo/sections/849.txt",
+        "sources/or/clackamas/zdo/sections/903.txt",
+        "sources/or/clackamas/zdo/sections/1005.txt",
+        "sources/or/clackamas/zdo/sections/1009.txt",
+        "sources/or/clackamas/zdo/sections/1010.txt",
+        "sources/or/clackamas/zdo/sections/1015.txt",
+        "sources/or/clackamas/zdo/sections/1102.txt",
+        "sources/or/clackamas/zdo/sections/1103.txt",
+        "sources/or/clackamas/zdo/sections/1105.txt",
+        "sources/or/clackamas/zdo/sections/1107.txt",
+        "sources/or/clackamas/zdo/sections/1203.txt",
+        "sources/or/clackamas/zdo/sections/1205.txt",
+        "sources/or/clackamas/zdo/sections/1206.txt",
+        "sources/or/clackamas/zdo/sections/1307.txt",
+        "sources/or/clackamas/zdo/sections/1309.txt",
+        "sources/or/clackamas/zdo/sections/1310.txt"
+      ],
+      "source_metrics": [
+        {
+          "source_file": "sources/or/clackamas/zdo/source_captures/5e88c1aa96b51fda7658b5bcf9ecd8cef53e3c51b3f62f95368baa980aa51b9a.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 6528,
+          "chars_per_page": 6528.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/315.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 49694,
+          "chars_per_page": 49694.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/316.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 25400,
+          "chars_per_page": 25400.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/401.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 97617,
+          "chars_per_page": 97617.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/406.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 61623,
+          "chars_per_page": 61623.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/407.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 2032,
+          "chars_per_page": 2032.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/510.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 46891,
+          "chars_per_page": 46891.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/511.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 6458,
+          "chars_per_page": 6458.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/512.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 10474,
+          "chars_per_page": 10474.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/602.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 27068,
+          "chars_per_page": 27068.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/703.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 63933,
+          "chars_per_page": 63933.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/704.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 12259,
+          "chars_per_page": 12259.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/705.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 8544,
+          "chars_per_page": 8544.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/706.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 83335,
+          "chars_per_page": 83335.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/709.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 35536,
+          "chars_per_page": 35536.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/710.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 10338,
+          "chars_per_page": 10338.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/712.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 12877,
+          "chars_per_page": 12877.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/713.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 18901,
+          "chars_per_page": 18901.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/806.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 6825,
+          "chars_per_page": 6825.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/837.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 20370,
+          "chars_per_page": 20370.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/839.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 6930,
+          "chars_per_page": 6930.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/840.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 1508,
+          "chars_per_page": 1508.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/841.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 23168,
+          "chars_per_page": 23168.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/848.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 4197,
+          "chars_per_page": 4197.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/849.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 3003,
+          "chars_per_page": 3003.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/903.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 5166,
+          "chars_per_page": 5166.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1005.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 88751,
+          "chars_per_page": 88751.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1009.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 29685,
+          "chars_per_page": 29685.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1010.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 35233,
+          "chars_per_page": 35233.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1015.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 25731,
+          "chars_per_page": 25731.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1102.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 12044,
+          "chars_per_page": 12044.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1103.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 3966,
+          "chars_per_page": 3966.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1105.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 25479,
+          "chars_per_page": 25479.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1107.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 11110,
+          "chars_per_page": 11110.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1203.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 4336,
+          "chars_per_page": 4336.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1205.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 4590,
+          "chars_per_page": 4590.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1206.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 10895,
+          "chars_per_page": 10895.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1307.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 99358,
+          "chars_per_page": 99358.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1309.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 1988,
+          "chars_per_page": 1988.0,
+          "is_extractable": true
+        },
+        {
+          "source_file": "sources/or/clackamas/zdo/sections/1310.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 2786,
+          "chars_per_page": 2786.0,
+          "is_extractable": true
+        }
+      ],
+      "fields": {
+        "title": {
+          "result": "matched",
+          "recorded_value": "Ord. ZDO-293",
+          "matched_string": "Ord. ZDO-293",
+          "source_file": "sources/or/clackamas/zdo/sections/315.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 307"
+        },
+        "action_status": {
+          "result": "derived",
+          "derived_reason": "Enacted record status derived from presence of codified section history entries",
+          "recorded_value": "Adopted",
+          "matched_string": null,
+          "source_file": "sources/or/clackamas/zdo/source_captures/5e88c1aa96b51fda7658b5bcf9ecd8cef53e3c51b3f62f95368baa980aa51b9a.txt",
+          "source_host": "www.clackamas.us",
+          "location": null
+        },
+        "history_date_as_printed": {
+          "result": "matched",
+          "recorded_value": "09/08/2026",
+          "matched_string": "09/08/2026",
+          "source_file": "sources/or/clackamas/zdo/sections/315.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 307"
+        },
+        "ordinance_number": {
+          "result": "matched",
+          "recorded_value": "ZDO-293",
+          "matched_string": "ZDO-293",
+          "source_file": "sources/or/clackamas/zdo/sections/315.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 307"
+        }
+      }
+    },
+    {
+      "record": "clackamas/ordinances/zdo_296.md",
+      "record_type": "legislative",
+      "jurisdiction": "or/clackamas",
+      "source_host": "www.clackamas.us",
+      "sources_available": [
+        "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt"
+      ],
+      "source_metrics": [
+        {
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 4566,
+          "chars_per_page": 4566.0,
+          "is_extractable": true
+        }
+      ],
+      "fields": {
+        "title": {
+          "result": "matched",
+          "recorded_value": "Z0411-26 & ZDO-296, City of Canby Urban Growth Boundary (UGB) Expansion",
+          "matched_string": "Z0411-26 & ZDO-296, City of Canby Urban Growth Boundary (UGB) Expansion",
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 3"
+        },
+        "action_status": {
+          "result": "derived",
+          "derived_reason": "Enacted record status derived from listing on county proposed-amendments index",
+          "recorded_value": "Proposed",
+          "matched_string": null,
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "location": null
+        },
+        "hearings[0].date": {
+          "result": "matched",
+          "recorded_value": "2026-11-09",
+          "matched_string": "November 9, 2026",
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 14"
+        },
+        "hearings[1].date": {
+          "result": "matched",
+          "recorded_value": "2026-12-01",
+          "matched_string": "December 1, 2026",
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 15"
+        },
+        "ordinance_number": {
+          "result": "matched",
+          "recorded_value": "ZDO-296",
+          "matched_string": "ZDO-296",
+          "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 1"
+        }
+      }
+    },
+    {
+      "record": "clackamas/ordinances/zdo_297.md",
+      "record_type": "legislative",
+      "jurisdiction": "or/clackamas",
+      "source_host": "www.clackamas.us",
+      "sources_available": [
+        "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt"
+      ],
+      "source_metrics": [
+        {
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "page_count": 1,
+          "total_chars": 4961,
+          "chars_per_page": 4961.0,
+          "is_extractable": true
+        }
+      ],
+      "fields": {
+        "title": {
+          "result": "matched",
+          "recorded_value": "Z0405-26 & ZDO-297, City of Molalla Urban Growth Boundary (UGB) Expansion",
+          "matched_string": "Z0405-26 & ZDO-297, City of Molalla Urban Growth Boundary (UGB) Expansion",
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 3"
+        },
+        "action_status": {
+          "result": "derived",
+          "derived_reason": "Enacted record status derived from listing on county proposed-amendments index",
+          "recorded_value": "Proposed",
+          "matched_string": null,
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "location": null
+        },
+        "hearings[0].date": {
+          "result": "matched",
+          "recorded_value": "2026-11-09",
+          "matched_string": "November 9, 2026",
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 19"
+        },
+        "hearings[1].date": {
+          "result": "matched",
+          "recorded_value": "2026-12-01",
+          "matched_string": "December 1, 2026",
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 20"
+        },
+        "ordinance_number": {
+          "result": "matched",
+          "recorded_value": "ZDO-297",
+          "matched_string": "ZDO-297",
+          "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+          "source_host": "www.clackamas.us",
+          "location": "page 1, line 1"
+        }
+      }
+    }
+  ],
+  "extraction_thresholds": {
+    "min_total_chars": 200,
+    "min_chars_per_page": 50.0
+  },
+  "summary": {
+    "total_records": 3,
+    "checked": 14,
+    "matched": 11,
+    "derived": 3,
+    "failed": 0,
+    "total_fields": 14,
+    "found_exact": 11,
+    "not_found": 0,
+    "source_text_not_extractable": 0,
+    "source_not_available": 0
+  },
+  "source_files": [
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1005.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 88751,
+      "chars_per_page": 88751.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1009.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 29685,
+      "chars_per_page": 29685.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1010.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 35233,
+      "chars_per_page": 35233.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1015.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 25731,
+      "chars_per_page": 25731.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1102.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 12044,
+      "chars_per_page": 12044.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1103.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 3966,
+      "chars_per_page": 3966.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1105.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 25479,
+      "chars_per_page": 25479.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1107.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 11110,
+      "chars_per_page": 11110.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1203.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 4336,
+      "chars_per_page": 4336.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1205.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 4590,
+      "chars_per_page": 4590.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1206.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 10895,
+      "chars_per_page": 10895.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1307.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 99358,
+      "chars_per_page": 99358.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1309.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 1988,
+      "chars_per_page": 1988.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/1310.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 2786,
+      "chars_per_page": 2786.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/315.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 49694,
+      "chars_per_page": 49694.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/316.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 25400,
+      "chars_per_page": 25400.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/401.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 97617,
+      "chars_per_page": 97617.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/406.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 61623,
+      "chars_per_page": 61623.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/407.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 2032,
+      "chars_per_page": 2032.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/510.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 46891,
+      "chars_per_page": 46891.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/511.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 6458,
+      "chars_per_page": 6458.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/512.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 10474,
+      "chars_per_page": 10474.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/602.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 27068,
+      "chars_per_page": 27068.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/703.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 63933,
+      "chars_per_page": 63933.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/704.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 12259,
+      "chars_per_page": 12259.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/705.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 8544,
+      "chars_per_page": 8544.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/706.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 83335,
+      "chars_per_page": 83335.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/709.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 35536,
+      "chars_per_page": 35536.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/710.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 10338,
+      "chars_per_page": 10338.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/712.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 12877,
+      "chars_per_page": 12877.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/713.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 18901,
+      "chars_per_page": 18901.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/806.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 6825,
+      "chars_per_page": 6825.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/837.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 20370,
+      "chars_per_page": 20370.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/839.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 6930,
+      "chars_per_page": 6930.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/840.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 1508,
+      "chars_per_page": 1508.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/841.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 23168,
+      "chars_per_page": 23168.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/848.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 4197,
+      "chars_per_page": 4197.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/849.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 3003,
+      "chars_per_page": 3003.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/sections/903.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 5166,
+      "chars_per_page": 5166.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/source_captures/00d19a32f8284483f44dc6962da5371ce6ef57c4479940143dc06757278b660f.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 4566,
+      "chars_per_page": 4566.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/source_captures/0ec92e1ea12cb3d76150523fcc44b1548973202db3cc49c85e2c6c2261aa6f62.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 4961,
+      "chars_per_page": 4961.0,
+      "is_extractable": true
+    },
+    {
+      "source_file": "sources/or/clackamas/zdo/source_captures/5e88c1aa96b51fda7658b5bcf9ecd8cef53e3c51b3f62f95368baa980aa51b9a.txt",
+      "source_host": "www.clackamas.us",
+      "page_count": 1,
+      "total_chars": 6528,
+      "chars_per_page": 6528.0,
+      "is_extractable": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source_url": "https://www.clackamas.us/planning/zdo",
+  "min_adopted_date": "2026-01-01",
+  "items": [
+    {
+      "section": "202",
+      "ordinance_number": null,
+      "date_as_printed": "09/08/2026",
+      "date_iso": "2026-09-08",
+      "exact_words": "Amended by 09/08/2026",
+      "why": "no ordinance number printed",
+      "status": "open"
+    },
+    {
+      "section": "804",
+      "ordinance_number": "ZDO-280",
+      "date_as_printed": "09/08/2026",
+      "date_iso": "2026-09-08",
+      "exact_words": "Amended by Ord. ZDO-280, 09/08/2026",
+      "why": "ordinance earliest printed date is 2021-10-23 (before 2026-01-01), but section 804 prints 09/08/2026",
+      "status": "open"
+    },
+    {
+      "ordinance_number": "ZDO-294",
+      "term": "noise",
+      "line_number": 70,
+      "line": "3. Noise management;",
+      "why": "unreviewed health watch term",
+      "status": "open"
+    }
+  ]
+}

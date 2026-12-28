@@ -1,0 +1,7 @@
+{
+  "state": "or",
+  "name": "Oregon",
+  "jurisdictions": {
+    "or/clackamas": "Clackamas County"
+  }
+}

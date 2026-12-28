@@ -1,0 +1,4 @@
+# Human-accepted unattributed section text changes (no new ordinance listed).
+# The importer accepts new text only when section and new_sha256 match
+# and both accepted_by and accepted_at are non-empty.
+accepted: []
